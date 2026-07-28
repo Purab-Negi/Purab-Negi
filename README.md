@@ -1,102 +1,123 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:22D3EE&height=200&section=header&text=Hi%20there,%20I'm%20Purab%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:22D3EE&height=220&section=header&text=Purab%20Negi&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full-Stack%20Developer%20%7C%20MERN%20%2B%20AI&descAlignY=52&descSize=18" width="100%"/>
 </p>
 
-<h3 align="center">Full-Stack (MERN) Developer | B.Tech CSE @ GGSIPU | Building AI-powered products</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=8B5CF6&center=true&vCenter=true&width=560&lines=B.Tech+CSE+%40+GGSIPU+(CGPA+9.25);Building+Agentix+AI+%E2%80%94+a+multi-agent+assistant;MERN+%2B+Multi-LLM+AI+Integrations;Open+to+Frontend+%2F+Full-Stack+roles" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:1609purab@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:1609purab@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://leetcode.com/u/Purab_Negi/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-</p>
-
----
-
-### 🚀 About Me
-
-- 🎓 B.Tech in Computer Science, GGSIPU (Batch 2023–2027) — CGPA 9.25
-- 💻 Core stack: **MongoDB · Express · React · Node.js**
-- 🧠 Currently building **Agentix AI** — a multi-agent AI assistant using LangGraph, LangChain & Groq
-- ☁️ Exploring AWS, Redis, and TypeScript through a File Storage Platform SaaS
-- 🏆 5-star HackerRank rating · 100+ DSA problems solved
-- 📌 Actively looking for **Frontend / Full-Stack Developer** roles and internships
-- ⚡ Fun fact: I'd rather ship a feature than write a test for it (working on that 😄)
-
----
-
-### 🛠️ Tech Stack
-
-**Languages & Core**
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
-
-**Frontend**
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white"/>
-</p>
-
-**Backend & Databases**
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-</p>
-
-**Cloud, Tools & AI**
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Purab-Negi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Purab-Negi&theme=tokyonight&hide_border=true"/>
+  <a href="https://github.com/Purab-Negi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Purab-Negi&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://komarev.com/ghpvc/?username=Purab-Negi&label=Profile%20Views&color=8B5CF6&style=for-the-badge"/>
+</p>
+
+<br/>
+
+## 🚀 About Me
+
+```
+const purab = {
+  role: "Full-Stack Developer (MERN)",
+  education: "B.Tech CSE, GGSIPU — CGPA 9.25 (2023–2027)",
+  currentlyBuilding: "Agentix AI — multi-agent AI assistant",
+  pastRole: "SDE Intern @ Sarth Techno Solutions",
+  codingProfile: "5⭐ HackerRank · 100+ DSA problems solved",
+  leadership: "Technical Advisor, Cultural Society @ GGSIPU",
+  lookingFor: "Frontend / Full-Stack Developer roles"
+};
+```
+
+<br/>
+
+## 💼 Experience
+
+<table>
+<tr>
+<td width="140" valign="top"><b>Jun – Jul 2025</b></td>
+<td>
+  <b>Software Developer Intern</b> · Sarth Techno Solutions<br/>
+  <sub>Shipped end-to-end MERN features · Built JWT-secured REST APIs · Led requirement analysis for dev tickets</sub>
+</td>
+</tr>
+<tr>
+<td width="140" valign="top"><b>Present</b></td>
+<td>
+  <b>Technical Advisor</b> · Cultural Society, GGSIPU<br/>
+  <sub>Led a 15-member tech team · Delivered a 200+ participant event with 95%+ satisfaction</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,cpp,py,html,css,react,nextjs,redux,tailwind,threejs,nodejs,express,mongodb,postgres,mysql,prisma,redis,aws,docker,firebase,vercel,git,postman&theme=dark&perline=8"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Purab-Negi&theme=tokyonight&no-frame=true&row=1&column=6"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"/>
 </p>
+
+<br/>
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://profile-summary-card.vercel.app/user/Purab-Negi?theme=tokyonight"/>
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Purab-Negi&theme=radical&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6"/>
+  <img height="165" src="https://github-profile-trophy.vercel.app/?username=Purab-Negi&theme=radical&no-frame=true&row=2&column=3&margin-w=8&margin-h=8"/>
 </p>
 
----
+<br/>
 
-### 📌 Featured Projects
+## 📌 Featured Projects
 
-| Project | Description | Tech |
-|---|---|---|
-| **[Agentix AI](https://github.com/Purab-Negi/agentix-ai)** | Microservice-based multi-agent AI assistant (chat + web search agents, more planned) | LangGraph, LangChain, Groq, Redis, MongoDB |
-| **[AuraBid](https://github.com/Purab-Negi/aurabid)** | Real-time bidding/auction platform | MERN Stack |
-| **[Prescripto](https://github.com/Purab-Negi/prescripto)** | Doctor appointment booking platform | MERN Stack |
+<table>
+<tr>
+<td width="33%" valign="top">
 
----
+### 🤖 [Agentix AI](https://github.com/Purab-Negi/agentix-ai)
+Microservice-based multi-agent assistant — 6-agent LangGraph workflow, Groq LLM + Tavily search, dual-layer Redis/MongoDB memory.
 
-### 📈 Visitors
+`React` `Node.js` `LangGraph` `Groq` `Redis`
+
+</td>
+<td width="33%" valign="top">
+
+### 🔨 [AuraBid](https://github.com/Purab-Negi/Aurea-Bid)
+Auction/bidding platform — role-based auth (Admin/Seller/Bidder), payment proof & admin approval pipeline.
+
+`MongoDB` `Express` `React` `JWT` `Cloudinary`
+
+</td>
+<td width="33%" valign="top">
+
+### 🏥 [Prescripto](https://github.com/Purab-Negi/prescripto)
+Multi-stakeholder healthcare platform with dashboards for patients, doctors & admins.
+
+`MongoDB` `Express` `React` `JWT` `Cloudinary`
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 <p align="center">
-  <img src="https://visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2FPurab-Negi&countColor=%236366F1"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:8B5CF6,100:6366F1&height=120&section=footer"/>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:6366F1&height=100&section=footer"/>
