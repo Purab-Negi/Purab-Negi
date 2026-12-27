@@ -73,7 +73,7 @@
 ## Tools I use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,redux,nodejs,express,fastapi,django,postgres,mysql,mongodb,redis,docker,aws,githubactions,git&perline=9" alt="Python, JavaScript, TypeScript, React, Next.js, Redux, Node.js, Express, FastAPI, Django, PostgreSQL, MySQL, MongoDB, Redis, Docker, AWS, GitHub Actions, Git">
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,nextjs,redux,django,fastapi,py,postgres,mysql,mongodb,redis,docker,aws,githubactions,git&perline=9" alt="JavaScript, TypeScript, Node.js, Express, React, Next.js, Redux, Django, FastAPI, Python, PostgreSQL, MySQL, MongoDB, Redis, Docker, AWS, GitHub Actions, Git">
 </p>
 
 Also LangChain, LangGraph, RAG and Qdrant for AI, and Razorpay, Stripe and Hyperswitch for payments.
@@ -82,6 +82,6 @@ Also LangChain, LangGraph, RAG and Qdrant for AI, and Razorpay, Stripe and Hyper
 
 - **Talking Crooks IT**, Technical Intern, June to August 2026: UI wireframes, prototypes and workflow fixes
 - **Sarth Techno Solutions**, Software Developer Intern, June to July 2025: React, REST API and MongoDB features for a live client product
-- **Cultural Society, GGSIPU**, Technical Advisor: led a 15-member tech team for an event with 200+ participants
+- **Navras Cultural Society, JEMTEC (GGSIPU)**, Technical Advisor: led a 15-member tech team for an event with 200+ participants
 
 <p align="center"><a href="https://purab-negi.vercel.app/"><b>The blocks are playable on my portfolio. Go smash my name.</b></a></p>
