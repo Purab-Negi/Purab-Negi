@@ -20,7 +20,6 @@
 - **Now:** Full Stack Developer Intern at PanScience Innovations
 - **Degree:** B.Tech Computer Science, GGSIPU, 2023 to 2027, CGPA 9.25
 - **Based in:** New Delhi, India
-- **Looking for:** a full-time job and freelance work
 
 ## What I work on
 
